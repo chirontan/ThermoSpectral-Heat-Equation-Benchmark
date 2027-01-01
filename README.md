@@ -6,7 +6,6 @@ ThermoSpectral is a computational study comparing a conventional numerical metho
 
 The project investigates how accurately a trained neural operator approximates heat equation solutions compared with a numerical solver, using a common set of test simulations.
 
-
 ## Governing Equation
 
 The one-dimensional heat equation with a cooling term is:
@@ -17,25 +16,25 @@ The one-dimensional heat equation with a cooling term is:
 \alpha \frac{\partial^2 T}{\partial x^2}
 -
 k(T-T_{\mathrm{env}})
+```
 
 Subject to Dirichlet boundary conditions:
 
-$$
+```math
 T(0,t)=T_{\mathrm{left}},
 \qquad
 T(L,t)=T_{\mathrm{right}}
-$$
-
+```
 
 ### Parameters
 
-- $T$: Temperature
-- $\alpha$: Thermal diffusivity
-- $k$: Cooling coefficient
-- $T_{\mathrm{env}}$: Environmental temperature
-- $x$: Spatial coordinate
-- $t$: Time
-- $L$: Length of the spatial domain
+- \(T\): Temperature
+- \(\alpha\): Thermal diffusivity
+- \(k\): Cooling coefficient
+- \(T_{\mathrm{env}}\): Environmental temperature
+- \(x\): Spatial coordinate
+- \(t\): Time
+- \(L\): Length of the spatial domain
 
 ## Methodology
 
@@ -146,4 +145,3 @@ It combines:
 The original dataset was created by **Nicholas Leland**. The project acknowledges the original creator and retains attribution to the source dataset.
 
 Please refer to the original dataset repository for its full description, licence, and copyright information.
-
