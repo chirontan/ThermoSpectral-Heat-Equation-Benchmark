@@ -6,6 +6,7 @@ ThermoSpectral is a computational study comparing a conventional numerical metho
 
 The project investigates how accurately a trained neural operator approximates heat equation solutions compared with a numerical solver, using a common set of test simulations.
 
+
 ## Governing Equation
 
 The one-dimensional heat equation with a cooling term is:
@@ -25,6 +26,7 @@ T(0,t)=T_{\mathrm{left}},
 \qquad
 T(L,t)=T_{\mathrm{right}}
 $$
+
 
 ### Parameters
 
