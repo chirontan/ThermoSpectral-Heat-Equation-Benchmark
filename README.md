@@ -10,30 +10,31 @@ The project investigates how accurately a trained neural operator approximates h
 
 The one-dimensional heat equation with a cooling term is:
 
-\[
+$$
 \frac{\partial T}{\partial t}
 =
 \alpha \frac{\partial^2 T}{\partial x^2}
 -
 k(T-T_{\mathrm{env}})
-\]
+$$
 
 Subject to Dirichlet boundary conditions:
 
-\[
+$$
 T(0,t)=T_{\mathrm{left}},
 \qquad
 T(L,t)=T_{\mathrm{right}}
-\]
+$$
 
-Where:
+### Parameters
 
-- \(T\): Temperature
-- \(\alpha\): Thermal diffusivity
-- \(k\): Cooling coefficient
-- \(T_{\mathrm{env}}\): Environmental temperature
-- \(x\): Spatial coordinate
-- \(t\): Time
+- $T$: Temperature
+- $\alpha$: Thermal diffusivity
+- $k$: Cooling coefficient
+- $T_{\mathrm{env}}$: Environmental temperature
+- $x$: Spatial coordinate
+- $t$: Time
+- $L$: Length of the spatial domain
 
 ## Methodology
 
