@@ -29,9 +29,9 @@ T(L,t)=T_{\mathrm{right}}
 ### Parameters
 
 - \(T\): Temperature
-- \(\alpha\): Thermal diffusivity
+- $\alpha$: Thermal diffusivity
 - \(k\): Cooling coefficient
-- \(T_{\mathrm{env}}\): Environmental temperature
+- $T_{\mathrm{env}}$: Environmental temperature
 - \(x\): Spatial coordinate
 - \(t\): Time
 - \(L\): Length of the spatial domain
@@ -49,9 +49,9 @@ A Fourier Neural Operator is trained to approximate the mapping from initial tem
 The model uses five input features:
 
 - Initial temperature profile
-- Thermal diffusivity (\(\alpha\))
-- Cooling coefficient (\(k\))
-- Environmental temperature (\(T_{\mathrm{env}}\))
+- Thermal diffusivity ($\alpha$)
+- Cooling coefficient ($k$)
+- Environmental temperature ($T_{\mathrm{env}}$)
 - Elapsed time
 
 ### 3. Comparative Evaluation
